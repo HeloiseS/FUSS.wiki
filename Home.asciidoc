@@ -1,4 +1,4 @@
-###Welcome to the FUSS wiki!
+====Welcome to the FUSS wiki!
 
 FUSS = For Use with Supernova Spectropolarimetry. And as the name indicates this package was created to help me reduce and analyse spectropolarimetric data of supernovae. FUSS consists of IRAF CL routines and a Python 2.7 package. The  IRAF routines are were written to remove some of the tedium associate with the reduction of spectra in; the Python package contains: A submodule (datred.py) intended for data reduction alongside IRAF tasks; a bundle of functions to help handle reduced spectropolarimetric data; the sub-modules polplot.py -- to create polar plots -- and stat.py -- to perform the occasional Principal Components Analysis or Pearson test.
 
