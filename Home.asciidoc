@@ -6,6 +6,14 @@ FUSS = For Use with Supernova Spectropolarimetry. And as the name indicates this
 This is a work in progress, and I will implement new functionalities as I need them. This code was made available mostly for the sake of result reproducibility, but anyone is welcome to use it, or part of it, should it be useful to them. If you do use it please cite: [14ad paper I guess?]
 
 === Dependencies
-The following packages are required: numpy, math, scipy (stats and odr), matplotlib (pyplot and gridspec), pylab, astropy, mpl_toolkits, pysynphot
+The following packages are required for the "full FUSS experience". For submodule specific dependencies, see their wiki page: 
+* numpy
+* math
+* scipy (stats and odr)
+* matplotlib (pyplot and gridspec)
+* pylab
+* astropy
+* mpl_toolkits
+* pysynphot
 
-Additionally, some function in datred.py require the list of chromatic zeror-angles for FORS2 which can be found on the http://www.eso.org/sci/facilities/paranal/instruments/fors/img/eps_theta_2000-01-25.txt[website]. The location of the file should be updated at the top of the datred.py file.
+Additionally, some function in datred.py require the list of chromatic zeror-angles for FORS2 which can be found on the ESO http://www.eso.org/sci/facilities/paranal/instruments/fors/img/eps_theta_2000-01-25.txt[website]. The location of the file should be updated at the top of the datred.py file.
