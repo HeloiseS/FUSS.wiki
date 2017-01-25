@@ -7,7 +7,7 @@ This is a work in progress, and I will implement new functionalities as I need t
 
 === Dependencies
 The following packages are required for the "full FUSS experience". For submodule specific dependencies, see their wiki page: 
-* numpy
+. numpy
 * math
 * scipy (stats and odr)
 * matplotlib (pyplot and gridspec)
