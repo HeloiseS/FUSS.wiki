@@ -8,4 +8,4 @@ This is a work in progress, and I will implement new functionalities as I need t
 ### Dependencies
 The following packages are required for the "full `FUSS` experience": `numpy`, `math`, `scipy` (`stats` and `ODR`), `matplotlib` (`pyplot` and `gridspec`), `pylab`, `astropy`, `mpl_toolkits`, and `pysynphot`. For sub-module specific dependencies, see their wiki page.
 
-Additionally, some function in `FUSS.datred` require the list of chromatic zero-angles for FORS2 which can be found on the ESO http://www.eso.org/sci/facilities/paranal/instruments/fors/img/eps_theta_2000-01-25.txt[website]. The location of the file should be updated at the top of the datred.py file.
+Additionally, some function in `FUSS.datred` require the list of chromatic zero-angles for FORS2 which can be found on the ESO [website](http://www.eso.org/sci/facilities/paranal/instruments/fors/img/eps_theta_2000-01-25.tx). The location of the file should be updated at the top of the datred.py file.
