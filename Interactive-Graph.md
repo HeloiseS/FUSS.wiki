@@ -11,11 +11,11 @@ Initialisation: DataRange(name, xdata, ydata, *args)
 - **ydata_err** (**1D Array**) : Error values for y. If none are provided, default is None.
 
 ### Attributes:
--x
--y
--yr: &#916;y
--start: ``min(x)``
--end: ``max(x)``
+- x
+- y
+- yr: &#916;y
+- start: ``min(x)``
+- end: ``max(x)``
 
 ### Methods
 
