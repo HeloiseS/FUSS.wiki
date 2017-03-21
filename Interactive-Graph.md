@@ -25,7 +25,7 @@ Defines 2 new attributes:
 - avg: The average of y over x. If yr is not None, then the weighted average will be calculated.
 
 **Parameters**
--self
+- self
 
 **Returns**
 - None
