@@ -30,7 +30,7 @@ Defines 2 new attributes:
 **Returns**
 - None
 
-## def_ranges():
+# def_ranges():
 Used to interactively define ranges from a graph and retrieve the data within those ranges. Makes uses the class ``DataRange`` and the function ``onclick()``. The latter is defined in ``FUSS.interactive_graph`` but not described in detail here because it is no use on its own.
 
 **Parameter**
