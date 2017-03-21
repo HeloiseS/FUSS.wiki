@@ -1,6 +1,6 @@
 The ``FUSS.interactive_graph`` sub-module allows for selection of data or data ranges by interaction with plots. It is used by the ``FUSS.isp_emission`` sub-module.
 
-## class DataRange
+# class DataRange
 It is used to store 2D data and contains a method to find the centre of the range and it's average value.
 
 Initialisation: DataRange(name, xdata, ydata, *args)
@@ -10,16 +10,16 @@ Initialisation: DataRange(name, xdata, ydata, *args)
 - **ydata** (**1D Array**) : Values of y
 - **ydata_err** (**1D Array**) : Error values for y. If none are provided, default is None.
 
-### Attributes:
+## Attributes:
 - x
 - y
 - yr: &#916;y
 - start: ``min(x)``
 - end: ``max(x)``
 
-### Methods
+## Methods
 
-**average()**
+### average()
 Defines 2 new attributes: 
 - middle: The median of x
 - avg: The average of y over x. If yr is not None, then the weighted average will be calculated.
